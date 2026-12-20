@@ -1,0 +1,25 @@
+- name: Monkeys
+  number: 1
+  links:
+  - https://codebreaker.xyz/problem/monkeys
+  - https://qoj.ac/problem/18165
+- name: Famished Cats
+  number: 2
+  links:
+  - https://codebreaker.xyz/problem/famishedcats
+  - https://qoj.ac/problem/18166
+- name: 3 Raptors
+  number: 3
+  links:
+  - https://codebreaker.xyz/problem/3raptors
+  - https://qoj.ac/problem/18167
+- name: Gemstones
+  number: 4
+  links:
+  - https://codebreaker.xyz/problem/gemstones
+  - https://qoj.ac/problem/18168
+- name: Lemon
+  number: 5
+  links:
+  - https://codebreaker.xyz/problem/lemon
+  - https://qoj.ac/problem/18169
